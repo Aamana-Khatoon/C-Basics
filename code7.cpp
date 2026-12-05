@@ -1,3 +1,4 @@
+// learning while loop to print multiple values without repeating code
 #include<iostream>
 using namespace std;
 int main(){
