@@ -1,3 +1,4 @@
+// performing arithmetic operations on two numbers using user input
 #include<iostream>
 using namespace std;
 int main(){
